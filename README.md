@@ -11,8 +11,24 @@
 
 ## 安装
 
+### 方式一：使用 uvx（推荐）
+
+无需安装，直接运行：
+
+```bash
+uvx pnic <input.png> [选项]
+```
+
+### 方式二：本地安装
+
 ```bash
 pip install -e .
+```
+
+安装后可直接使用：
+
+```bash
+pnic <input.png> [选项]
 ```
 
 ## 使用方法
